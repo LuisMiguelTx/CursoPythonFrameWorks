@@ -1,0 +1,1 @@
+print('Minha jornada em python basico no senai esta sendo boa depois da segunda aula \U0001F680\U0001F40D')

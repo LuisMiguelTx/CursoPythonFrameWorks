@@ -1,0 +1,12 @@
+from os import system as limptela
+limptela('cls')
+produto_1=input('Qual é o nome do produto que vai ser cadastrado?')
+Quantidade_1=int(input('Qual é a quantidade disponivel deste produto?'))
+preco_1=float(input('Qual sera o valor deste produto cadastrado?'))
+print('O resumo geral sobre este produto é\n')
+print('Nome:')
+print(produto_1)
+print('Quantidade:')
+print(Quantidade_1)
+print('Preco:')
+print(preco_1)

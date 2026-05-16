@@ -1,0 +1,10 @@
+print('---Calculador de Descontos---')
+nick_=input('Qual é o nome do produto?\n:')
+preco_1=float(input('Qual é o preco do produto?\n:'))
+descount_=float(input('Qual é a porcentagem de desconto no produto?\n:'))
+desconto=preco_1*(descount_/100)
+preco_descount=preco_1-desconto
+print('-----Resultado-----')
+print('Nome\t\tPreço sem Desconto\tPreço com Desconto')
+print(f'{nick_}\t\t{preco_1}                    \t{preco_descount}')
+print('Obrigado por usar nossos serviços')

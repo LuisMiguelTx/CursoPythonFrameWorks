@@ -1,0 +1,5 @@
+l1=float(input('Qual é o valor do lado 1?\n:'))
+l2=float(input('Qual é o valor do lado 2?\n:'))
+l3=float(input('Qual é o valor do lado 3?\n:'))
+maiorl=max(l1,l2,l3)
+print(f'O suas medidas correspondem a um triangulo?\n:')
