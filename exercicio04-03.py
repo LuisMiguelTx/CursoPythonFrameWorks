@@ -1,0 +1,1 @@
+inscrição_confirmada=Trueo[]

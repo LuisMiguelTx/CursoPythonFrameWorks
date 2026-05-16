@@ -1,0 +1,17 @@
+from os import system as limptela
+limptela('cls')
+print('Recibo Mialich')
+print('--------------------')
+print('Itens Comprados\t\tQuantidade\tPreço')
+print('Sabonte Dove             \t5\t12,98')
+print('Leite Italac\t            \t4cx          \t46,79')
+print('Bolacha Nikito\t          \t7             \t16,85')
+print('Nescau 780g\t             \t3              \t28,58')
+print('-------------------')
+print('-------------------')
+print('Forma de Pagamento \n1.Dinheiro \n2.Cartão Debito' 
+'\n3.Cartão De Credito \n4.Pix \n5.Cartão Socio Mialich')
+print('-------------------------')
+print('------------------------')
+print('A forma de pagamento usada foi PIX')
+print('Data: 06//07//2067')

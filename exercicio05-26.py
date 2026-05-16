@@ -1,0 +1,10 @@
+salario_=float(input('Qual é o seu salario mensal?\n:'))
+print('='*40)
+print('='*40)
+tempt=int(input('Ha quanto tempo voce trabalha na empresa(em anos)?\n:'))
+print('='*40)
+print('='*40)
+prest=float(input('Qual valor da prestação que vc deseja?\n:'))
+print('='*40)
+
+print(f'O seu emprestimo foi\n:{salario_>3000 and tempt>2 and prest<(salario_*(30/100)) }')
